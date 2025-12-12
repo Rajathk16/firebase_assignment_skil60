@@ -1,0 +1,127 @@
+body {
+  background: lightgray;
+  font-family: Times New Roman;
+}
+
+.page-container {
+  padding-top: 100px;
+}
+
+.auth-card {
+  background: white;
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 30px;
+  border: 5px dotted black;
+}
+
+.dashboard-container {
+  background: lightgray;
+  padding: 20px;
+}
+
+.dashboard-card {
+  background: white;
+  border: 4px double black;
+  padding: 20px;
+  width: 800px;
+  margin: auto;
+  height: 500px;
+  overflow: scroll;
+}
+
+.title {
+  color: red;
+  font-size: 32px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.dashboard-title {
+  color: red;
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.subtitle {
+  color: black;
+  font-size: 18px;
+  text-align: center;
+}
+
+.subtitle span {
+  color: red;
+  font-weight: bold;
+}
+
+.section-title {
+  color: red;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 3px solid black;
+  background: white;
+  font-size: 14px;
+}
+
+button {
+  background: red;
+  color: white;
+  padding: 12px;
+  border: 3px solid black;
+  font-size: 18px;
+  font-weight: bold;
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  width: auto;
+  padding: 8px 15px;
+  background: red;
+  font-size: 14px;
+}
+
+.task-form {
+  background: white;
+  border: 5px ridge black;
+  padding: 20px;
+  margin: 15px 0;
+}
+
+.task-item {
+  background: white;
+  border: 4px groove black;
+  padding: 15px;
+  margin: 10px 0;
+}
+
+.task-content {
+  color: black;
+  font-size: 16px;
+}
+
+.task-content div {
+  margin: 5px 0;
+}
+
+.task-content span {
+  color: red;
+  font-weight: bold;
+}
+
+.task-actions {
+  text-align: right;
+  margin-top: 10px;
+}
